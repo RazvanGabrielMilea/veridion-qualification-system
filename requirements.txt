@@ -1,0 +1,14 @@
+numpy
+requests
+tqdm
+
+# --- Runtime dependency (not a Python package) ---
+# This system requires Ollama running locally for LLM inference and embeddings.
+# Install from: https://ollama.com
+#
+# Then pull the required models:
+#   ollama pull llama3.1:8b
+#   ollama pull nomic-embed-text
+#
+# Start the server before running any scripts:
+#   ollama serve

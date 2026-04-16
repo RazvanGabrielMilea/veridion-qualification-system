@@ -1,0 +1,781 @@
+VERIDION COMPANY QUALIFICATION RESULTS
+======================================================================
+
+QUERY: Logistic companies in Romania
+  Type: semantic | Role: direct
+  Results: 5 qualified, 1 borderline
+  Time: 136.15s
+
+  TOP QUALIFIED:
+    ✓ STILL (Dragomirești-Vale, Romania)
+      Develops, produces, and distributes intralogistics equipment and systems, directly providing logistics services in Romania.
+    ✓ OSCAR (Bucharest, Romania)
+      Directly provides logistics services in Romania, including storage and fuel distribution.
+    ✓ Transgaz (Mediaș, Romania)
+      Directly provides gas transmission services in Romania, matching the query.
+    ✓ Valbur (Constanța, Romania)
+      Facilitates global trade and investment, including physical movement of industrial goods, which is a form of logistics service.
+    ✓ Brasov Industrial Portfolio (Bucharest, Romania)
+      Provides logistics facilities and solutions, but does not explicitly mention transportation services.
+
+  BORDERLINE:
+    ~ Valtec (Bucharest, Romania)
+      Distributes lubricants and related products, but does not provide transportation services or supply chain management solutions.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Public software companies with more than 1,000 employees.
+  Type: structured | Role: direct
+  Results: 14 qualified, 2 borderline
+  Time: 181.87s
+
+  TOP QUALIFIED:
+    ✓ CGI (Montreal, Canada)
+      Directly provides business consulting, systems integration, managed IT services, and application development.
+    ✓ EPAM (Newtown, United States)
+      Directly provides software engineering, digital platform engineering, and digital product design services.
+    ✓ Tietoevry (Espoo, Finland)
+      Directly provides software development and IT consulting services to businesses.
+    ✓ Wipro (Doddakannelli, India)
+      Provides information technology, consulting, and business process services to businesses.
+    ✓ Tata Consultancy Services (Mumbai, India)
+      Provides information technology consulting, outsourcing, and software services to businesses.
+    ✓ Mphasis (New York, United States)
+      Provides technology solutions, cloud services, and digital transformation to businesses.
+    ✓ NTT DATA (Tokyo, Japan)
+      Provides IT consulting, business process services, IT modernization, and managed services to businesses.
+    ✓ Fujitsu (Kawasaki, Japan)
+      Directly provides IT services and solutions, including software development.
+    ✓ Globant (Luxembourg, Luxembourg)
+      Directly provides AI-driven software development, business transformation solutions, and cloud services.
+    ✓ Concentrix (Newark, United States)
+      Provides enterprise software solutions development, outsourcing services, and digital transformation consulting to businesses.
+    ✓ ASGN (Glen Allen, United States)
+      Provides IT consulting, professional staffing, and enterprise software solutions for commercial and government clients.
+    ✓ Capgemini (Toronto, Canada)
+      Provides management and IT consulting services across various industries including public sector and manufacturing.
+    ✓ Atos (Bezons, France)
+      Provides information technology services, digital transformation solutions, and consulting, but does not directly provide software products or services to businesses in the specified geography.
+    ✓ Genpact (United States)
+      Provides automation and AI solutions development, digital transformation consulting, cloud technology solutions development, which are all related to software.
+
+  BORDERLINE:
+    ~ CACI (Reston, United States)
+      Provides professional services and information technology solutions for national security, government, and private sector clients, but does not directly provide software products or services to businesses.
+    ~ DWS Group (Melbourne, Australia)
+      Provides IT, business, and management consulting services, but does not directly provide software products or services to businesses in the specified geography.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Food and beverage manufacturers in France
+  Type: semantic | Role: manufacturer
+  Results: 21 qualified, 0 borderline
+  Time: 198.68s
+
+  TOP QUALIFIED:
+    ✓ Domaine Godeau (Beaulieu-sur-Layon, France)
+      Manufactures beverages including wine production, which is a type of food and beverage product.
+    ✓ Geyer (Paris, France)
+      Specializes in food production, particularly beverage manufacturing in France.
+    ✓ Famille Pouille (Bonneville, France)
+      Directly manufactures and produces food and beverage products.
+    ✓ Conserverie Fourmi (Rennes, France)
+      Operates as a micro-conserverie and food production business, specializing in canning and preservation of seasonal fruits and vegetables.
+    ✓ Riviera Kombucha (Grasse, France)
+      Produces and distributes kombucha beverages, with a focus on artisanal and locally sourced ingredients.
+    ✓ Club-Mate (Paris, France)
+      Specializes in the production of natural, yerba mate-infused sparkling beverages.
+    ✓ Auvergnat Cola (Lempdes, France)
+      Directly manufactures and distributes beverages in France.
+    ✓ La Limonaderie de Paris (Nanterre, France)
+      Specializes in artisanal beverage manufacturing and distribution in France.
+    ✓ Elixia (Champagnole, France)
+      Specializes in organic limonade production, which is a type of beverage manufacturing.
+    ✓ Dior (France)
+      Manufactures luxury goods including fashion and beauty products, which is a type of food and beverage product.
+    ✓ Paniers d'Eve (Canet, France)
+      Manufactures food products including fruit and vegetable processing, which is a type of food and beverage product.
+    ✓ MILHADE Vins & Spiritueux (Libourne, France)
+      Directly manufactures wine and spirits in France.
+    ✓ Dechelette Estate (Belleville-en-Beaujolais, France)
+      Manufactures wine and provides distribution services in France.
+    ✓ Kermené (Le Mené, France)
+      Manufactures and distributes butcher and charcuterie products for the food and beverage sector.
+    ✓ Fermenting & Co (Les Sables-d'Olonne, France)
+      Artisanally produces fermented beverages but also offers direct-to-consumer sales.
+    ✓ La Péro (Givors, France)
+      Manufactures and exports alcoholic beverages, including wine-based drinks.
+    ✓ Yumi (Paris, France)
+      Manufactures natural beverages, but also offers online retail services.
+    ✓ L'Essinganaise (Vallières-les-Grandes, France)
+      Manufactures prepared African dishes and beverages in France.
+    ✓ LA MULTILOCALE (Solliès-Toucas, France)
+      Engages in regenerative agriculture and food processing, including local beverage distribution and processing.
+    ✓ GreenLeaf Mate (Levallois-Perret, France)
+      Produces natural, energy-boosting beverages but also offers retail services.
+    ✓ INOU (Paris, France)
+      Produces fruits and processes them into various products, which can be considered a food/beverage manufacturer.
+
+  BORDERLINE:
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Companies that could supply packaging materials for a direct-to-consumer cosmetics brand
+  Type: semantic | Role: supplier
+  Results: 21 qualified, 4 borderline
+  Time: 256.28s
+
+  TOP QUALIFIED:
+    ✓ Minh Trang Packaging (Ho Chi Minh City Saigon, VN)
+      Manufactures and supplies direct-to-consumer cosmetic packaging products, including bottles and jars.
+    ✓ Shenzhen Itop Cosmetic Packaging (Pingshan District, CN)
+      Manufactures and distributes cosmetic packaging solutions, including bottles and accessories, globally.
+    ✓ Crystal International (Toronto, Canada)
+      Specialized in plastic injection molding and glass components, providing customized packaging solutions for cosmetics brands.
+    ✓ Lesopack Cos Packaging (Melbourne, Australia)
+      Directly provides custom cosmetic packaging solutions to the beauty industry.
+    ✓ Shanghai Bochen Cosmetic Packaging (Fengxian District, CN)
+      Produces and distributes cosmetic packaging products globally, serving the cosmetics industry.
+    ✓ Sunshine Packaging (Hangzhou, CN)
+      Designs, manufactures, and exports eco-friendly cosmetics packaging solutions to the global market.
+    ✓ BAOLILONG GLASS PACKAGING (Guangdong Province, CN)
+      Produces and supplies custom glass packaging products to the cosmetics industry.
+    ✓ Aurelo Packaging Co (St Leonards, Australia)
+      Directly provides eco-friendly skincare and beauty packaging solutions, including sustainable glass dropper bottles, caps, and packaging for serums.
+    ✓ YONWOO (Incheon, KR)
+      Produces and supplies cosmetic packaging solutions, including airless pumps, vacuum pumps, and eco-friendly packaging options.
+    ✓ Standard Mold (Anyang-si, KR)
+      Manufactures and supplies cosmetic packaging and containers for the cosmetics industry, serving both domestic and international markets.
+    ✓ SHEACK Packaging (Shanghai, CN)
+      Provides packaging solutions for consumer goods, including pumps, caps, bottles, tubes, triggers, droppers, and jars for the cosmetics industry.
+    ✓ Central de Envasados (Alcalá de Henares, Spain)
+      Directly provides packaging solutions for cosmetics brands, including co-packing and eco-friendly options.
+    ✓ Walmart (Bentonville, United States)
+      Retail corporation with a broad range of products, including packaging materials for cosmetics brands.
+    ✓ SZ SJ Packaging (Shenzhen, CN)
+      Specializes in eco-friendly cosmetic packaging manufacturing for the beauty and personal care industries.
+    ✓ Wenjing Packaging (Jincheng, CN)
+      Manufactures cosmetic packaging products, including jars, foam bottles, and lotion bottles, for the cosmetics industry.
+    ✓ Silver Spur (Cerritos, United States)
+      Manufactures and distributes glass and plastic containers, closures, and caps, serving the cosmetics industry.
+    ✓ Yijie Packaging (Yongkang, CN)
+      Manufactures and supplies a wide range of packaging products, including plastic, glass, and paper-based solutions for cosmetics brands.
+    ✓ Ningbo Onson (Ningbo, CN)
+      Designs, molds, and produces cosmetic packaging products, including custom solutions for perfume and other cosmetics brands.
+    ✓ seycosmetics.co.uk (Tampa, United States)
+      Provides cosmetic packaging wholesale and manufacturing services to businesses, aligning with the query's intent.
+    ✓ Flextribe (Austin, United States)
+      Offers eco-friendly packaging solutions, including reusable packaging options, which could be suitable for direct-to-consumer cosmetics brands.
+    ✓ Lonza Capsules & Health Ingredients (Basel, Switzerland)
+      Provides capsule design and manufacturing services, but also supplies ingredients which could be related to packaging materials.
+
+  BORDERLINE:
+    ~ Fildas Trading (Bucharest, Romania)
+      Imports and distributes pharmaceuticals, dermatological cosmetics, and technical-medical products, but the primary focus is not on packaging materials for direct-to-consumer cosmetics brands.
+    ~ GreenLeaf Mate (Levallois-Perret, France)
+      Produces and distributes natural beverages, but also offers eco-friendly packaging solutions which could be related to the query.
+    ~ BrightLNK (United States)
+      Provides supply chain solutions and product development services, but may not directly provide packaging materials for cosmetics brands.
+    ~ PolyPeptide (Baar, Switzerland)
+      Provides manufacturing services, including cosmetics, but does not directly supply packaging materials.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Construction companies in the United States with revenue over $50 million
+  Type: structured | Role: direct
+  Results: 15 qualified, 1 borderline
+  Time: 269.15s
+
+  TOP QUALIFIED:
+    ✓ DPR Construction (Redwood City, United States)
+      Directly provides construction management and general contracting services in the United States with revenue over $50 million.
+    ✓ Halmar International (Nanuet, United States)
+      Directly provides heavy civil infrastructure projects, including construction services, in the United States with revenue over $50 million.
+    ✓ Tutor Perini (Los Angeles, United States)
+      Directly provides construction services in the United States with revenue over $50 million.
+    ✓ Kiewit (Omaha, United States)
+      Directly provides engineering, construction, procurement, and development services for various sectors in the United States with significant revenue.
+    ✓ EMCOR Group (Norwalk, United States)
+      Directly provides construction services in the United States with revenue over $50 million.
+    ✓ Fluor (Irving, United States)
+      Directly provides engineering, procurement, and construction services in the United States with revenue over $50 million.
+    ✓ Quanta Services (Houston, United States)
+      Directly provides infrastructure contracting and engineering services in the United States with revenue over $50 million.
+    ✓ Lemartec (Coconut Grove, United States)
+      Directly provides construction management and general contracting services for industrial, aviation, power, and large commercial projects in the United States with revenue over $50 million.
+    ✓ Bechtel (Reston, United States)
+      Directly provides construction services in the United States with revenue over $50 million.
+    ✓ Versar (Washington, United States)
+      Directly provides infrastructure projects and construction services in the United States with revenue over $50 million.
+    ✓ BNBuilders (Seattle, United States)
+      Specializes in commercial building solutions for various sectors, including life sciences and healthcare, in the United States.
+    ✓ Colaska (Anchorage, United States)
+      Engaged in transportation infrastructure construction and maintenance in the United States, but does not explicitly mention revenue over $50 million.
+    ✓ Trusted Solutions Group (Washington, United States)
+      Provides construction services, including labor staffing and general contracting, but does not explicitly mention revenue over $50 million.
+    ✓ BrandSafway (Atlanta, United States)
+      Provides industrial, commercial, and infrastructure sector services, including scaffolding systems and shoring, in the United States.
+    ✓ Brock Group (Deer Park, United States)
+      Provides multi-craft specialty services for industrial and commercial sectors in the United States but does not explicitly mention revenue over $50 million.
+
+  BORDERLINE:
+    ~ Focus Civil Construction Group (Portland, United States)
+      Specializes in construction management, design-build, and general contracting for various sectors, but does not explicitly mention revenue over $50 million or significant infrastructure projects.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Pharmaceutical companies in Switzerland
+  Type: semantic | Role: direct
+  Results: 29 qualified, 1 borderline
+  Time: 225.6s
+
+  TOP QUALIFIED:
+    ✓ Helsinn (Lugano, Switzerland)
+      Directly provides pharmaceutical products and services in Switzerland.
+    ✓ Acino (Zurich, Switzerland)
+      Directly provides pharmaceutical products and services in Switzerland.
+    ✓ TRB Chemedica (Carouge, Switzerland)
+      Directly operates as a pharmaceutical company in Switzerland.
+    ✓ Ferring (Saint-Prex, Switzerland)
+      Directly operates as a biopharmaceutical company in Switzerland.
+    ✓ Galderma (Zug, Switzerland)
+      Directly involved in the development, manufacturing, and distribution of dermatological treatments and skin care products in Switzerland.
+    ✓ ADC Therapeutics (Épalinges, Switzerland)
+      Researches, develops, manufactures, and commercializes antibody drug conjugates (ADCs) for the treatment of hematological malignancies in Switzerland.
+    ✓ Alcon (Switzerland)
+      Directly provides ophthalmic pharmaceutical products and services in Switzerland.
+    ✓ IBSA (Lugano, Switzerland)
+      Directly provides pharmaceutical products in Switzerland.
+    ✓ A. Menarini (Zurich, Switzerland)
+      Directly provides pharmaceutical products in Switzerland.
+    ✓ Debiopharm (Lausanne, Switzerland)
+      Directly provides biopharmaceutical products and services in Switzerland.
+    ✓ MSD (Lucerne, Switzerland)
+      Directly operates as a pharmaceutical company in Switzerland.
+    ✓ PolyPeptide (Baar, Switzerland)
+      Directly operates as a contract development and manufacturing organization for the pharmaceutical industry in Switzerland.
+    ✓ Octapharma (Lachen, Switzerland)
+      Directly develops, manufactures, and distributes human protein-based therapies for various medical conditions.
+    ✓ Bachem (Bubendorf, Switzerland)
+      Directly develops and manufactures peptides and oligonucleotides for research, clinical development, and pharmaceutical applications.
+    ✓ Idorsia (Allschwil, Switzerland)
+      Directly discovers, develops, and commercializes small molecule therapeutics for various medical conditions.
+    ✓ OM Pharma (Meyrin, Switzerland)
+      Directly involved in pharmaceutical research, development, and production in Switzerland.
+    ✓ CRISPR Therapeutics (Zug, Switzerland)
+      Develops gene editing technologies and gene-based medicines for various diseases in Switzerland.
+    ✓ Celonic (Basel, Switzerland)
+      Develops and manufactures biologics, including monoclonal antibodies, bispecifics, and other complex molecules in Switzerland.
+    ✓ Stallergenes Greer (Baar, Switzerland)
+      Develops and commercializes allergen immunotherapy products in Switzerland, aligning with the query's intent.
+    ✓ Sumitomo Pharma Switzerland (Basel, Switzerland)
+      Directly provides pharmaceutical manufacturing and distribution in Switzerland.
+    ✓ Siegfried (Zofingen, Switzerland)
+      Provides contract development and manufacturing of pharmaceuticals in Switzerland.
+    ✓ Tillotts Pharma (Rheinfelden, Switzerland)
+      Directly operates as a pharmaceutical company in Switzerland, but with limited product range.
+    ✓ AbelaPharm (Zurich, Switzerland)
+      Directly operates as a pharmaceutical company in Switzerland, but with focus on dietary supplements.
+    ✓ Lonza (Basel, Switzerland)
+      Provides integrated solutions for the healthcare industry, including biologics, small molecules, and specialized modalities manufacturing, but does not directly develop or manufacture medicines.
+    ✓ Lonza Capsules & Health Ingredients (Basel, Switzerland)
+      Provides capsule design, manufacturing, and encapsulation technology services to the pharmaceutical industry in Switzerland.
+    ✓ CordenPharma (Basel, Switzerland)
+      Provides contract development and manufacturing of active pharmaceutical ingredients in Switzerland.
+    ✓ CARBOGEN AMCIS (Bubendorf, Switzerland)
+      Operates as a Contract Development and Manufacturing Organization (CDMO) for the pharmaceutical industry in Switzerland.
+    ✓ PSI CRO (Zug, Switzerland)
+      Provides clinical research services, including pharmaceutical and biotechnology products, but does not directly develop or manufacture medicines.
+    ✓ KD Pharma Group (Bioggio, Switzerland)
+      Provides contract development and manufacturing services for pharmaceutical and nutraceutical solutions, but does not directly develop or manufacture medicines.
+
+  BORDERLINE:
+    ~ Nestlé Health Science (Vevey, Switzerland)
+      Operates in the healthcare sector, offering nutritional products and pharmaceutical solutions, but primarily focuses on nutrition rather than medicine development or manufacturing.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: B2B SaaS companies providing HR solutions in Europe
+  Type: mixed | Role: direct
+  Results: 33 qualified, 4 borderline
+  Time: 278.24s
+
+  TOP QUALIFIED:
+    ✓ Pandapé (Edinburgh, United Kingdom)
+      Directly provides human resources software solutions, including recruitment and selection, HR management, employee onboarding, payroll management, etc. in the UK.
+    ✓ quarksUp (Paris, France)
+      Directly develops and provides human resources management software as a service, including employee mobility management, employee onboarding, etc. in France.
+    ✓ Sincron HR (Bucharest, Romania)
+      Specializes in providing HR software solutions, including recruitment, talent management, and HR analytics, directly matching the query.
+    ✓ Ciphr (Reading, United Kingdom)
+      Develops and provides HR software and payroll solutions, including cloud-based platforms, directly matching the query.
+    ✓ Team2go (Seville, Spain)
+      Directly provides HR software solutions to businesses in Europe, focusing on employee management and development.
+    ✓ Trakstar (Wierden, Netherlands)
+      Directly provides human resources management software and performance management solutions to businesses in Europe, focusing on employee engagement and development.
+    ✓ Factorial (Barcelona, Spain)
+      Directly provides HR software solutions to medium-sized enterprises and large corporations in Europe, focusing on administrative streamlining, employee management, and operational efficiency.
+    ✓ Toba HR Solutions (Ghent, Belgium)
+      Directly provides HR software solutions to medium-sized enterprises and large corporations with complex HR needs in Europe.
+    ✓ UK HR Cloud (Manchester, United Kingdom)
+      Directly provides HR Management System (HRMS) software solutions to businesses in Europe, focusing on compliance, legal requirements, and employee engagement.
+    ✓ Tenea Talent (Abrera, Spain)
+      Directly provides a modular suite of HR management modules for employee onboarding, telework management, and whistleblowing channels in Europe.
+    ✓ Lucca (Barcelona, Spain)
+      Directly provides modular human resources software solutions with multiple HR modules for performance evaluation, absences, and time tracking in Europe.
+    ✓ HRappka (Lublin, Poland)
+      Directly provides HR management software to businesses in Europe.
+    ✓ Cantoriel (Saint-Herblain, France)
+      Directly provides integrated and modular Human Resources Information System (SIRH) software to businesses in France.
+    ✓ ICON HR (Cramlington, United Kingdom)
+      Directly provides cloud-based HR software solutions to businesses in the UK.
+    ✓ Bizneo HR (Madrid, Spain)
+      Directly provides human resources software solutions, including cloud-based HR management platforms and recruitment technology to businesses in Spain.
+    ✓ Jooma (Lyon, France)
+      Directly provides HR and payroll management services as a SaaS solution in Europe, targeting medium-sized enterprises.
+    ✓ Novative (Nyon, Switzerland)
+      Offers cloud-based HR and payroll management software solutions, directly matching the query.
+    ✓ INPACT (Lyon, France)
+      Provides payroll and human resources software solutions as a publisher and integrator, directly matching the query.
+    ✓ Visma YouServe (Amsterdam, Netherlands)
+      Directly provides HR software and services to businesses in Europe, focusing on employee management.
+    ✓ ASCIA (Malveira, Portugal)
+      Directly provides IT solutions for human resource management, including software for payroll processing, attendance management, employee benefits, recruitment, and talent management.
+    ✓ BCS HR Software ('s-Hertogenbosch, Netherlands)
+      Directly provides HR management and payroll administration software to businesses in Europe, focusing on employee management and development.
+    ✓ uMan Xpert (São Mamede de Infesta, Portugal)
+      Directly provides HR management software for businesses in Europe.
+    ✓ Moorepay (Manchester, United Kingdom)
+      Directly provides payroll and HR services to businesses in the UK, which is part of Europe.
+    ✓ Kammi (Paris, France)
+      Provides human resources management software and consulting services to businesses in France, but the description is not as specific as Team2go's.
+    ✓ Sun RH (France)
+      Provides HR management software solutions to businesses of all sizes and sectors in France, but the description is not as specific as Trakstar's or Team2go's.
+    ✓ Microtis (Steinfort, Luxembourg)
+      Provides HR management software solutions, but primarily serves the aerospace, service, and transportation industries.
+    ✓ NOVRH (Marseille, France)
+      Provides SIRH and payroll software solutions to medium-sized enterprises in France, but also offers training services and maintenance.
+    ✓ Kapsoon (Marseille, France)
+      Provides digital HR management solutions for insurance agents and brokers in France, but may not serve medium-sized enterprises or large corporations with complex HR needs.
+    ✓ Staff & Go (Hombourg, France)
+      Provides agile HR software solutions focusing on payroll and personnel management in France, but may not serve medium-sized enterprises or large corporations with complex HR needs.
+    ✓ Foederis (Etoy, Switzerland)
+      Provides SaaS-based HR solutions, but with a focus on talent management and not employee development.
+    ✓ Crocodile (Carlisle, United Kingdom)
+      Provides HR software solutions in the UK, focusing on employee management and development, but primarily serves small businesses.
+    ✓ Asys (Lyon, France)
+      Specialized in human resources (HR) management software for various industries, including agriculture, industry, and retail, but may not be a direct match for the query's focus on employee management and development.
+    ✓ Paychex (Hamburg, Germany)
+      Provides payroll accounting and HR data integration solutions, but with a focus on public sector and financial services.
+
+  BORDERLINE:
+    ~ HRWare Consulting (Mainz, Germany)
+      Provides HR software solutions and consulting services to businesses in Germany, but the focus seems more on consulting than software development.
+    ~ Sesame HR (Valencia, Spain)
+      Provides human resources software solutions to businesses in Spain, but the focus seems more on consulting than software development, and the description is not as specific as Team2go's or Trakstar's.
+    ~ HR Campus (Dübendorf, Switzerland)
+      Provides human resources consulting, software solutions, and related services, but also offers external workforce management services and payroll administration.
+    ~ Globant (Luxembourg, Luxembourg)
+      Provides software development services, but does not directly provide HR solutions in Europe.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Clean energy startups founded after 2018 with fewer than 200 employees
+  Type: structured | Role: direct
+  Results: 36 qualified, 2 borderline
+  Time: 287.01s
+
+  TOP QUALIFIED:
+    ✓ Alotta (Ålesund, Norway)
+      Develops renewable energy solutions, including floating photovoltaic systems and hardware for renewable energy.
+    ✓ Pellbin Turbine (Sundbyberg, Sweden)
+      Develops turbine concepts designed to convert the forces of ocean and tidal currents into electricity.
+    ✓ Planethon (Stockholm, Sweden)
+      Directly provides research and analysis for renewable energy and sustainability solutions.
+    ✓ Tri Hita Consulting (Denpasar, ID)
+      Specializes in sustainability, energy efficiency, and climate change consulting services.
+    ✓ Volta Capital (Riccione, Italy)
+      Provides consulting, project development, installation, monitoring, and long-term value creation for renewable energy solutions.
+    ✓ Kraftkar Energi (Ål, Norway)
+      Provides solar energy products and services, including off-grid energy solutions and solar panel manufacturing.
+    ✓ Yeşil Bir Gelecek (Selçuklu, TR)
+      Directly provides carbon footprint calculation services and environmental consulting, fitting the query's description.
+    ✓ Magnora (Oslo, Norway)
+      Engaged in the development and management of data center and renewable energy projects, fitting the query's description of clean energy solutions.
+    ✓ Sol Industries (Klepp, Norway)
+      Develops and manufactures T-Vawt Micro Wind Turbines for the renewable energy sector, directly matching the query's description of clean energy startups.
+    ✓ Norhybrid Renewables (Porsgrunn, Norway)
+      Develops, manufactures, and integrates renewable energy solutions, directly matching the query.
+    ✓ Fallorka (Akureyrarbær, IS)
+      Produces and sells renewable energy products, including wind turbines, directly matching the query.
+    ✓ Lundeseter Solcellepark (Kongsvinger, Norway)
+      Develops and produces solar panels, directly matching the query.
+    ✓ Folksol (Täby kommun, Sweden)
+      Directly provides solar energy solutions, fits the clean energy and startup criteria.
+    ✓ NextGEN Energy (Quinto di Treviso, Italy)
+      Provides energy storage solutions, fits the clean energy and startup criteria.
+    ✓ Sembakken (Denmark)
+      Directly provides solar energy systems, fits the clean energy and startup criteria.
+    ✓ VASOL TECH (Stockholm, Sweden)
+      Provides solar power solutions for remote regions, fits the clean energy and startup criteria.
+    ✓ Tesla Ocean Turbine (Örebro, Sweden)
+      Develops and deploys tidal energy harvesting systems, fits the clean energy and startup criteria.
+    ✓ Sunnytek (Ekerö, Sweden)
+      Directly provides solar, wind, and thermal energy technologies.
+    ✓ Siemens Energy (Espoo, Finland)
+      Directly provides products and services related to energy technology, including renewable energy equipment manufacturing.
+    ✓ MantaWind (Uppsala kommun, Sweden)
+      Directly specializes in offshore wind and clean energy technology development.
+    ✓ ReFire_ev (New Delhi, India)
+      Develops electric vehicle charging infrastructure and lithium-ion battery technology, which is a clean energy solution.
+    ✓ Enercon (Skara, Sweden)
+      Specializes in the construction of wind turbines, which is a clean energy solution.
+    ✓ Climatico (Frederiksværk, Denmark)
+      Produces and installs renewable energy solutions, including wind turbines, solar panels, and rainwater harvesting systems.
+    ✓ Solarschmiede (Belp, Switzerland)
+      Directly provides photovoltaic system planning services, a clean energy solution.
+    ✓ Krefter (Oslo, Norway)
+      Develops and operates data centers, renewable energy solutions, and computer networking products.
+    ✓ ValfryX (Valencia, Spain)
+      Specializes in renewable energy production and comprehensive energy management solutions for businesses, aligning with the query's intent.
+    ✓ Home Energy (Malmo, Sweden)
+      Specialized in producing and supplying small-scale renewable energy products, aligning with the query's intent.
+    ✓ Hisun (Crosby, United States)
+      Specializes in new energy battery materials, including electrolytes for lithium and sodium ion batteries, which is a clean energy solution.
+    ✓ BRF Vivstavarvsvägen (Stockholm, Sweden)
+      Specializes in solar panels and related rooftop work, which is a clean energy solution.
+    ✓ BlueTec Vest (Årdal, Norway)
+      Manufactures solar panel systems, but does not explicitly state a focus on startups or innovation.
+    ✓ Sowin Power (Nesoddtangen, Norway)
+      Develops and sells power stations for residential markets, but does not explicitly state a focus on innovation or startups.
+    ✓ Rögle Vindkraftpark (Ängelholm, Sweden)
+      Operates in the solar energy sector, providing solar energy equipment supply and wind turbine construction.
+    ✓ Verta (Stavanger, Norway)
+      Specializes in small-scale vertical axis wind turbines for renewable energy generation, with a focus on environmental services and renewables.
+    ✓ IKM InWind (Sola, Norway)
+      Provides maintenance and inspection services for renewable energy infrastructure, but also manufactures equipment.
+    ✓ Utilify (New York, United States)
+      Provides energy consulting and digital auditing services, which aligns with clean energy solutions.
+    ✓ Styri (Oslo, Norway)
+      Provides engineering consultancy services for the maritime and heavy-duty industries with a focus on clean energy solutions, but does not explicitly mention startups.
+
+  BORDERLINE:
+    ~ Ecoviso (Marseille, France)
+      Provides eco-responsible solutions, including water management and sustainable development, but does not explicitly mention clean energy startups.
+    ~ Asvata (Mumbai, India)
+      Focuses on sustainable climate action solutions, but its primary offerings are not directly related to clean energy startups.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Fast-growing fintech companies competing with traditional banks in Europe.
+  Type: semantic | Role: competitor
+  Results: 15 qualified, 6 borderline
+  Time: 266.09s
+
+  TOP QUALIFIED:
+    ✓ Folio (Oslo, Norway)
+      Offers software-based banking and financial services, directly competing with traditional banks in Europe.
+    ✓ CTC FUND (London, United Kingdom)
+      Operates on blockchain networks, providing decentralized finance services that directly compete with traditional banking models in Europe.
+    ✓ Salauddin Global Trading (London, United Kingdom)
+      Provides money transfer services, directly competing with traditional banks in Europe.
+    ✓ Agility FX (London, United Kingdom)
+      Provides international foreign exchange and currency exchange services, directly competing with traditional banks in Europe.
+    ✓ Mangal Money Transfer (Edgware, United Kingdom)
+      Specialized in remittance services, which is a type of financial service that competes with traditional banks.
+    ✓ FGC Money Transfer (Hounslow, United Kingdom)
+      Specialized in foreign exchange and money remittance services, competing with traditional banks in Europe.
+    ✓ VIP Exchange (London, United Kingdom)
+      Provides foreign exchange, currency conversion, and money transfer services, competing with traditional banks in Europe.
+    ✓ European Pay (Paris, France)
+      Develops and operates a digital payment platform, competing with traditional banks in Europe through innovative financial services.
+    ✓ Brink's Solutions Nederland (Utrecht, Netherlands)
+      Provides payment and cash management solutions for businesses, partially matching the query.
+    ✓ City Exchange (Oldbury, United Kingdom)
+      Provides foreign exchange and remittance services, competing with traditional banks in Europe.
+    ✓ Phin (Starnberg, Germany)
+      Provides mobile banking platform, competing with traditional banks in Europe.
+    ✓ SkyHarvest (Vienna, Austria)
+      Provides data-driven solutions for farmers and governments, partially matching the query as an agricultural finance company.
+    ✓ Euro-Rijn Financial Services (Moerdijk, Netherlands)
+      Engaged in commodity trade finance, which is a type of financial service that competes with traditional banks.
+    ✓ EasyKassa (Krems an der Donau, Austria)
+      Operates as a service provider in the e-commerce and payment processing sector, offering online payment solutions that compete with traditional banks.
+    ✓ Buzz HR (Manchester, United Kingdom)
+      Offers HR software solutions for small businesses in the UK, partially matching the query as it provides a similar service to individuals and businesses.
+
+  BORDERLINE:
+    ~ Ariv Pay (London, United Kingdom)
+      Offers payment processing and financial services for businesses, but markets are not exclusively focused on traditional banking competition.
+    ~ Credito21 (Madrid, Spain)
+      Provides online credit comparison services and financial advisory, partially matching the query but with significant uncertainty regarding direct competition with traditional banks in Europe.
+    ~ NextGEN Energy (Quinto di Treviso, Italy)
+      Offers energy storage solutions, partially matching the query as it provides a substitute service in the energy sector, but not directly competing with traditional banks.
+    ~ Brasov Industrial Portfolio (Bucharest, Romania)
+      Provides production and logistics facilities, but does not directly offer fintech services or compete with traditional banks.
+    ~ Planethon (Stockholm, Sweden)
+      Provides environmental services and sustainability solutions, partially related to fintech but not directly competing with traditional banks.
+    ~ EcoExpert Green Consulting (Oradea, Romania)
+      Provides services related to sustainability and governance, but does not directly compete with traditional banks in Europe.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: E-commerce companies using Shopify or similar platforms
+  Type: semantic | Role: direct
+  Results: 18 qualified, 2 borderline
+  Time: 240.36s
+
+  TOP QUALIFIED:
+    ✓ Dell Technologies (Chatswood, Australia)
+      Dell Technologies uses e-commerce as part of its business model and has a strong online presence.
+    ✓ Aotea Wellness (Auckland, NZ)
+      Aotea Wellness uses Shopify and has a strong online presence for selling wellness products.
+    ✓ Toys"R"Us (Parsippany-Troy Hills, United States)
+      Toys
+    ✓ Harbor Freight (Calabasas, United States)
+      Directly operates an e-commerce platform for tools and equipment.
+    ✓ Hy-Vee (United States)
+      Directly operates an e-commerce platform for grocery shopping and delivery services.
+    ✓ Lululemon (United States)
+      Directly operates an e-commerce platform for athletic apparel and related products.
+    ✓ The Home Depot (Atlanta, United States)
+      Home improvement retail corporation with a strong e-commerce presence and likely uses Shopify or similar platforms.
+    ✓ PEZ Candy (Orange, United States)
+      PEZ Candy operates an e-commerce platform using Shopify, directly matching the query.
+    ✓ Decathlon (Villeneuve-d'Ascq, France)
+      Uses Shopify and has a strong e-commerce presence.
+    ✓ L'Essinganaise (Vallières-les-Grandes, France)
+      Uses Shopify and sells prepared African dishes online.
+    ✓ Kohler (Auckland, NZ)
+      Directly uses Shopify for e-commerce operations and has a strong online presence.
+    ✓ Nespresso (Seoul, KR)
+      Uses a subscription-based model and has a strong online presence, likely using Shopify or similar platforms.
+    ✓ Ford Credit (Manchester, United Kingdom)
+      Uses a manufacturing model with an online presence, likely using Shopify or similar platforms for e-commerce operations.
+    ✓ EasyKassa (Krems an der Donau, Austria)
+      EasyKassa provides e-commerce payment solutions, which aligns with the query's intent.
+    ✓ H&M Home (Kuwait City, KW)
+      Uses e-commerce platform to sell home goods, but unclear if using Shopify specifically.
+    ✓ Coop Sleep Goods (Los Angeles, United States)
+      Coop Sleep Goods has a strong e-commerce presence and likely uses Shopify or similar platforms.
+    ✓ Flextribe (Austin, United States)
+      Uses Shopify and offers eco-friendly packaging solutions online.
+    ✓ Produit en Bretagne (Brest, France)
+      Has an e-commerce model and may use Shopify, but description is unclear.
+
+  BORDERLINE:
+    ~ Unilever (Bucharest, Romania)
+      Retail and distribution of consumer goods, but unclear if using Shopify or similar platforms.
+    ~ Fujitsu (Kawasaki, Japan)
+      Provides IT services and solutions, but unclear if related to e-commerce or Shopify.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Renewable energy equipment manufacturers in Scandinavia
+  Type: mixed | Role: manufacturer
+  Results: 41 qualified, 6 borderline
+  Time: 247.33s
+
+  TOP QUALIFIED:
+    ✓ Kraftkar Energi (Ål, Norway)
+      Manufactures solar panels and provides renewable energy solutions.
+    ✓ CIRKEL Energi (Viborg, Denmark)
+      Produces solar panels, wind turbines, and battery systems for renewable energy.
+    ✓ Sol Industries (Klepp, Norway)
+      Develops and manufactures T-Vawt Micro Wind Turbines for renewable energy.
+    ✓ Norhybrid Renewables (Porsgrunn, Norway)
+      Develops, manufactures, and integrates various renewable energy solutions, including wind turbines.
+    ✓ David Nyren (Lindome, Sweden)
+      Manufactures solar panels and provides renewable energy solutions.
+    ✓ KVA Wind (Skjern, Denmark)
+      Produces residential wind turbines and offers renewable energy solutions.
+    ✓ Climatico (Frederiksværk, Denmark)
+      Produces and installs renewable energy solutions, including solar panels and wind turbines.
+    ✓ Sola Markis & Persienn (Karlstad, Sweden)
+      Manufactures solar panels and related products, with a focus on renewable energy solutions.
+    ✓ Ventum Dynamics (Stavanger, Norway)
+      Manufactures wind turbines and operates in the renewable energy sector.
+    ✓ Alotta (Ålesund, Norway)
+      Manufactures floating photovoltaic systems and provides related services, operating in the renewable energy sector.
+    ✓ VASOL TECH (Stockholm, Sweden)
+      Manufactures solar panels and provides related services, with a focus on clean, self-sufficient energy systems.
+    ✓ Texon (Klepp, Norway)
+      Directly manufactures solar panels and wind turbines, serving the energy sector.
+    ✓ Erikshester Vindpark (Vetlanda kommun, Sweden)
+      Produces and operates wind turbines, serving the renewable energy sector.
+    ✓ Vestas (Aarhus, Denmark)
+      Designs, produces, installs, and services wind turbines, directly related to renewable energy equipment.
+    ✓ Logic-Energy (Denmark)
+      Designs and produces small wind turbines, serving the renewable energy sector.
+    ✓ EWP Windtower Production (Landskrona, Sweden)
+      Manufactures wind power equipment, including large steel structures for wind turbines.
+    ✓ Rögle Vindkraftpark (Ängelholm, Sweden)
+      Supplies solar energy equipment and builds wind turbines, indicating a manufacturing role in the renewable energy sector.
+    ✓ MantaWind (Uppsala kommun, Sweden)
+      Specializes in offshore wind and clean energy technology, indicating a manufacturing role in the renewable energy sector.
+    ✓ DEIF Wind Power Technology (Skive, Denmark)
+      Develops control solutions for wind turbines, indicating a manufacturing role in the renewable energy sector.
+    ✓ Verta (Stavanger, Norway)
+      Manufactures small-scale vertical axis wind turbines, directly satisfying the query.
+    ✓ Bioener (Brøndby, Denmark)
+      Manufactures biomass fired energy plants, directly satisfying the query.
+    ✓ Tesla Ocean Turbine (Örebro, Sweden)
+      Develops and deploys tidal energy harvesting systems, directly satisfying the query.
+    ✓ Carita och Torbjörn (Lekebergs kommun, Sweden)
+      Specializes in the production and sale of wind power equipment and related services, operating a wind power park.
+    ✓ Againity (Norrköping, Sweden)
+      Manufactures Organic Rankine Cycle (ORC) turbines and Battery Energy Storage Systems (BESS).
+    ✓ Lundeseter Solcellepark (Kongsvinger, Norway)
+      Manufactures solar panels and provides renewable energy solutions, but also offers community engagement services.
+    ✓ BlueTec Vest (Årdal, Norway)
+      Manufactures solar panel systems and provides renewable energy solutions, but also offers agricultural services.
+    ✓ Sunnytek (Ekerö, Sweden)
+      Manufactures solar panels, wind turbines, and thermal energy technologies, but also provides services like installation and maintenance.
+    ✓ windainergy (Göteborgs Stad, Sweden)
+      Develops and manufactures AI-optimized wind power systems for local communities and small businesses.
+    ✓ Folksol (Täby kommun, Sweden)
+      Provides renewable energy solutions, including solar panels and smart batteries, with a focus on manufacturing.
+    ✓ Next Fabrication (Aarhus, Denmark)
+      Produces metal and composite parts for renewable energy applications, including wind turbines and solar systems.
+    ✓ WindSpider (Sandnes, Norway)
+      Manufactures lifting solutions for wind turbines, directly related to renewable energy equipment.
+    ✓ Sembakken (Denmark)
+      Manufactures and installs solar energy systems, including photovoltaic panels, for commercial and residential customers.
+    ✓ Norwin Energy (Copenhagen, Denmark)
+      Develops, manufactures, installs, and maintains wind turbines, serving the renewable energy sector.
+    ✓ Hydra Tidal Energy Technology (Harstad, Norway)
+      Develops technology for offshore renewable energy sources, but does not manufacture physical goods directly.
+    ✓ ENERCON (Malmo, Sweden)
+      Manufactures wind energy equipment and provides related services, aligning with the query's focus on renewable energy equipment manufacturers.
+    ✓ Envision Energy Denmark (Silkeborg, Denmark)
+      Develops and tests wind turbines, but also provides services which are not a perfect match.
+    ✓ Liftra (Aalborg, Denmark)
+      Manufactures lifting and transportation solutions for the wind energy sector, but also provides services which are not a perfect match.
+    ✓ DEIF (Skive, Denmark)
+      Manufactures power control and energy management solutions, including switchboard equipment and protection relays.
+    ✓ BRF Vivstavarvsvägen (Stockholm, Sweden)
+      Produces solar panels and offers related services, but also provides sustainable property renovation services.
+    ✓ Krefter (Oslo, Norway)
+      Develops and operates data centers, renewable energy solutions, but does not directly manufacture equipment.
+    ✓ BayWa r.e. Scandinavia (Malmo, Sweden)
+      Manufactures renewable energy semiconductor components and provides project consulting services, but does not directly match the query.
+
+  BORDERLINE:
+    ~ Pellbin Turbine (Sundbyberg, Sweden)
+      Develops turbine concepts for ocean and tidal current energy production, which is a type of renewable energy.
+    ~ IKM InWind (Sola, Norway)
+      Provides maintenance and inspection services for renewable energy infrastructure, but also manufactures equipment which is a partial match.
+    ~ Home Energy (Malmo, Sweden)
+      Manufactures and supplies small-scale renewable energy products, including solar panels and wind turbines, but also provides installation and consulting services.
+    ~ Effecta Energy Solutions (Kungsbacka, Sweden)
+      Operates in the renewable energy sector, but also provides heating solutions and installation services.
+    ~ Magnora (Oslo, Norway)
+      Engaged in data center and renewable energy projects, but not directly manufacturing equipment for renewable energy sources.
+    ~ Sowin Power (Nesoddtangen, Norway)
+      Develops and sells power stations for residential markets, focusing on clean energy solutions, but does not directly match the query.
+
+──────────────────────────────────────────────────────────────────────
+
+QUERY: Companies that manufacture or supply critical components for electric vehicle battery production
+  Type: semantic | Role: manufacturer
+  Results: 43 qualified, 3 borderline
+  Time: 267.91s
+
+  TOP QUALIFIED:
+    ✓ Hisun (Crosby, United States)
+      Manufactures lithium ion battery electrolytes, silicon carbon anodes, and new energy battery materials.
+    ✓ Stratus Materials (Pittsburgh, United States)
+      Develops and manufactures manganese-rich, cobalt-free cathode active materials for lithium-ion batteries, a critical component for electric vehicle battery production.
+    ✓ QuantumScape (San Jose, United States)
+      Develops and produces solid-state lithium-metal batteries for electric vehicles, a critical component for electric vehicle battery production.
+    ✓ Li Hongte (Xi'an, CN)
+      Develops and manufactures lithium-ion battery cathode materials, a critical component for electric vehicle battery production.
+    ✓ Mitra Chem (Mountain View, United States)
+      Develops and manufactures lithium-ion battery materials, a critical component for EV battery production.
+    ✓ East Saint先行 (Beiguan, CN)
+      Produces lithium-ion battery cathode materials and electric vehicle battery packs, a perfect match for the query.
+    ✓ Shan Shan Technology (Pudong, CN)
+      Specializes in the research, production, and sales of lithium-ion battery anode materials, directly contributing to electric vehicle battery production.
+    ✓ Hunan Yueneng New Energy Battery Material Co., Ltd. (Yuhu, CN)
+      Researches, produces, and sells lithium-ion battery cathode materials, ternary cathode materials, and new energy vehicle battery materials, directly supporting electric vehicle battery production.
+    ✓ You Shan Technology (Jiaxing, CN)
+      Engages in lithium-ion battery material research and development, manufacturing, and sales, directly contributing to electric vehicle battery production.
+    ✓ Sili Energy (Daejeon, KR)
+      Manufactures silicon cathode materials and provides battery technology consulting services.
+    ✓ CIDEcell (San Sebastián, Spain)
+      Produces customized electrodes and cells for various types of batteries.
+    ✓ Shanshan Technology (Vaasa, Finland)
+      Manufactures lithium battery anode materials and provides sustainable battery material production services.
+    ✓ Nascent Materials (Newark, United States)
+      Develops and manufactures cathode materials for lithium-ion batteries, including LFP and lithium manganese oxide.
+    ✓ Sepion Technologies (Alameda, United States)
+      Manufactures lithium-metal battery separators, directly relevant to electric vehicle battery production.
+    ✓ Fengyang Pengen (Fuyang, CN)
+      Manufactures lithium-ion batteries and provides related services, directly relevant to electric vehicle battery production.
+    ✓ RJETech (Guangzhou, CN)
+      Manufactures battery cells and systems for energy storage and electric vehicles, directly relevant to electric vehicle battery production.
+    ✓ Dongdao New Energy (Zhanjiang, CN)
+      Manufactures lithium-ion battery anode materials and electrolytes, directly relevant to electric vehicle battery production.
+    ✓ GT Solve (Chennai, India)
+      Manufactures electric vehicle components, directly satisfying the query.
+    ✓ SolidEdge Solution (East District, TW)
+      Manufactures solid-state lithium battery materials and components, directly relevant to the query.
+    ✓ Blue New Energy Technology (Shaoxing, CN)
+      Manufactures lithium-ion battery key components, including separators and materials, directly relevant to EV battery production.
+    ✓ RUSTOR (Shkotovsky District, RU)
+      Manufactures cathode materials for lithium-ion batteries, a critical component for EV battery production, and directly satisfies the query.
+    ✓ Shenzhen Atsm Energy (Tianhe District, CN)
+      Manufactures and supplies critical components for electric vehicle battery production, including lithium-ion battery materials.
+    ✓ Kunlun New Materials (Hebei, CN)
+      Develops and produces power-type lithium-ion battery materials, including electrolyte solutions.
+    ✓ Yide New Energy (Shaoshan, CN)
+      Researches, produces, and applies lithium-ion battery anode materials.
+    ✓ Greenbatt Technology (Baar, Switzerland)
+      Develops and manufactures battery cells using technology for lithium-ion and solid-state batteries.
+    ✓ Charge CCCV (Binghamton, United States)
+      Manufactures lithium-ion battery composition and provides essential materials to the EV industry.
+    ✓ Rusaccum (Saint Petersburg, RU)
+      Develops solid-state batteries with a focus on lithium-ion batteries and solid-state lithium sources, providing critical components for EV battery production.
+    ✓ GuTai Battery Technology (Shenzhen, CN)
+      Develops advanced battery material technology, including solid-state electrolyte manufacturing, which is essential for EV battery production.
+    ✓ Taibang New Energy (Chongqing, CN)
+      Researches, develops, and industrializes new solid-state lithium batteries and key lithium battery materials, providing critical components for EV battery production.
+    ✓ Hunan TianTai TianRun New Energy Technology (Jinshi, CN)
+      Manufactures lithium-ion battery cathode material, directly relevant to electric vehicle battery production.
+    ✓ Xinliyuan (Yangzhou, CN)
+      Develops and manufactures solid-state lithium batteries, directly relevant to electric vehicle battery production.
+    ✓ Rongbai Lithium Battery (Yuyao, CN)
+      Manufactures lithium-ion battery cathode materials and provides consulting services, directly relevant to electric vehicle battery production.
+    ✓ Nuvvon (Parsippany-Troy Hills, United States)
+      Develops and commercializes solid-state lithium metal batteries, directly relevant to electric vehicle battery production.
+    ✓ Zhejiang Shengmei Lithium Battery Materials (Jinhua, CN)
+      Manufactures sustainable lithium battery materials, directly relevant to electric vehicle battery production.
+    ✓ Altmin (Hyderabad, India)
+      Develops and manufactures battery materials, including eco-friendly options, but does not explicitly mention manufacturing critical components for EV battery production.
+    ✓ Solid Power (Louisville, United States)
+      Develops all-solid-state battery technology, which is a critical component for electric vehicle battery production.
+    ✓ NexTech Batteries (Carson City, United States)
+      Develops lithium-sulfur battery technology and offers coated separators, which are relevant to EV battery production, but the company's primary focus is on consumer electronics.
+    ✓ Hengchuang (Yancheng City, CN)
+      Supplies critical components for electric vehicle battery production, including lithium battery cathode materials.
+    ✓ FeovaEnergy (Singapore, SG)
+      Manufactures cathode materials for lithium-ion batteries and provides technical consulting services to the new energy industry.
+    ✓ Zakuro (Ann Arbor, United States)
+      Develops solid-state lithium batteries with a focus on technologies that utilize lithium metal anodes.
+    ✓ Wanbang New Energy (Dongpo, CN)
+      Manufactures critical components for electric vehicles, including cathode materials and electrolytes.
+    ✓ Nanjing Blue Solid New Energy (Liyang, CN)
+      Manufactures solid-state electrolytes, a critical component for electric vehicle batteries.
+    ✓ Poly Energy (Kowloon, HK)
+      Develops energy storage solutions, including all-solid-state batteries, but does not explicitly mention manufacturing critical components for EV battery production.
+
+  BORDERLINE:
+    ~ Ecopwr (Säffle, Sweden)
+      Provides solar panels, generators, and spare batteries, which are related to renewable energy and could be tangentially relevant to electric vehicles. However, the primary focus is on outdoor recreation and retail, not direct supply of critical components for EV battery production.
+    ~ POLYENTECH (Foshan, CN)
+      Researches, develops, produces, and sells new battery materials and solid-state batteries, but does not explicitly mention manufacturing critical components for EV battery production.
+    ~ DEIF (Skive, Denmark)
+      Manufactures power control and energy management solutions, but does not directly mention electric vehicle battery production or critical components.
+
+──────────────────────────────────────────────────────────────────────
+
